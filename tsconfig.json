@@ -1,25 +1,57 @@
 {
   "compilerOptions": {
-    "module": "nodenext",
-    "moduleResolution": "nodenext",
-    "resolvePackageJsonExports": true,
-    "esModuleInterop": true,
-    "isolatedModules": true,
-    "declaration": true,
-    "removeComments": true,
-    "emitDecoratorMetadata": true,
-    "experimentalDecorators": true,
-    "allowSyntheticDefaultImports": true,
+    // =========================================================================
+    // Language & Runtime
+    // =========================================================================
     "target": "ES2023",
-    "sourceMap": true,
-    "outDir": "./dist",
-    "rootDir": "./",
-    "incremental": true,
-    "skipLibCheck": true,
-    "strictNullChecks": true,
+    "lib": ["ES2023"],
+    "types": ["node"],
+
+    // =========================================================================
+    // Module Resolution
+    // =========================================================================
+    "module": "NodeNext",
+    "moduleResolution": "NodeNext",
+    "resolvePackageJsonExports": true,
+
+    // =========================================================================
+    // Path Aliases
+    // =========================================================================
+    "paths": {
+      "@/*": ["./src/*"]
+    },
+
+    // =========================================================================
+    // Interoperability
+    // =========================================================================
+    "esModuleInterop": true,
+    "allowSyntheticDefaultImports": true,
+
+    // =========================================================================
+    // NestJS Decorators
+    // =========================================================================
+    "experimentalDecorators": true,
+    "emitDecoratorMetadata": true,
+
+    // =========================================================================
+    // Type Checking
+    // =========================================================================
+    "strict": true,
+    "noUnusedLocals": true,
+    "noUnusedParameters": true,
+    "noImplicitOverride": true,
     "forceConsistentCasingInFileNames": true,
-    "noImplicitAny": false,
-    "strictBindCallApply": false,
-    "noFallthroughCasesInSwitch": false
+
+    // =========================================================================
+    // Build & Compilation
+    // =========================================================================
+    "rootDir": "./",
+    "outDir": "./dist",
+    "declaration": true,
+    "sourceMap": true,
+    "removeComments": true,
+    "incremental": true,
+    "isolatedModules": true,
+    "skipLibCheck": true
   }
 }

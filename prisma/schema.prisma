@@ -1,0 +1,35 @@
+generator client {
+  provider     = "prisma-client"
+  output       = "../generated/prisma"
+  moduleFormat = "cjs"
+}
+
+datasource db {
+  provider = "postgresql"
+}
+
+/**
+ * ===============================
+ * User Module
+ * ===============================
+ */
+
+model User {
+  id    Int     @id @default(autoincrement())
+  email String  @unique
+  name  String?
+}
+
+
+
+/**
+ * ===============================
+ * Content Module
+ * ===============================
+ */
+
+/**
+ * ===============================
+ * Payment Module
+ * ===============================
+ */
